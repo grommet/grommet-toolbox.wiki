@@ -18,15 +18,15 @@ linterTasks(gulp);
 // ...
 ``` 
 
-### Load current option 
+### Load current options 
 
-If you want to access the current `option` instance from grommet-toolbox you can do the following:
+If you want to access the current `options` instance from grommet-toolbox you can do the following:
 
 ```javascript
 
-import {getOption} from 'grommet-toolbox';
+import {getOptions} from 'grommet-toolbox';
 
-const option = getOption();
+const options = getOptions();
 ```
 
 ### Run webpack from command-line
