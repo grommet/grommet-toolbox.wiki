@@ -44,3 +44,7 @@ If you have your webpack config and want to use grommet-toolbox you can do the f
 ```javascript
 gulp dist --config $PATH_TO_YOUR_WEBPACK_CONFIG
 ```
+
+### Use your own linters
+
+To use your own linter configuration just add `.eslintrc` and/or `.scss-lint.yml` at the root folder of your project.
