@@ -48,3 +48,9 @@ gulp dist --config $PATH_TO_YOUR_WEBPACK_CONFIG
 ### Use your own linters
 
 To use your own linter configuration just add `.eslintrc` and/or `.scss-lint.yml` at the root folder of your project.
+
+### Create a dist without minified code
+
+Sometimes it is useful to run `gulp dist` and evaluate the generated bundle. To achieve that, run the following:
+
+`gulp dist --skipMinify`
