@@ -34,7 +34,7 @@ const options = getOptions();
 If you want to run webpack from the command-line you can do the following:
 
 ```bash
-webpack --config node_module/grommet-toolbox/lib/webpack.dist.config.js
+webpack --config node_modules/grommet-toolbox/lib/webpack.dist.config.js
 ```
 
 ### Use your own webpack configuration
